@@ -20,5 +20,3 @@ define find-vendor-blobs
     		$(NOOP), \
     		$(1)/$(vendor_file):$(vendor_file)))
 endef
-
-
